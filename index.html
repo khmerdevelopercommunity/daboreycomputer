@@ -1,12 +1,17 @@
 <!DOCTYPE html>
 <html lang="km">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes">
     <title>DB Computer</title>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
     <style>
-        * { margin: 0; padding: 0; box-sizing: border-box; }
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
 
         body {
             font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
@@ -49,7 +54,9 @@
             text-decoration: none;
         }
 
-        .logo span { color: #2b7a78; }
+        .logo span {
+            color: #2b7a78;
+        }
 
         .logo img {
             width: 40px;
@@ -69,7 +76,10 @@
             margin-left: auto;
         }
 
-        .nav-qr { display: flex; align-items: center; }
+        .nav-qr {
+            display: flex;
+            align-items: center;
+        }
 
         .nav-qr img {
             width: 64px;
@@ -86,7 +96,7 @@
 
         .nav-qr img:hover {
             transform: scale(1.06);
-            box-shadow: 0 6px 16px rgba(0,0,0,0.15);
+            box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
         }
 
         .lang-toggle {
@@ -120,7 +130,9 @@
             transition: color 0.2s;
         }
 
-        .menu-toggle:hover { color: #2b7a78; }
+        .menu-toggle:hover {
+            color: #2b7a78;
+        }
 
         .nav-links {
             display: flex;
@@ -196,8 +208,8 @@
             width: 44px;
             height: 44px;
             border-radius: 50%;
-            background: rgba(255,255,255,0.85);
-            border: 1px solid rgba(0,0,0,0.08);
+            background: rgba(255, 255, 255, 0.85);
+            border: 1px solid rgba(0, 0, 0, 0.08);
             color: #1e4a5f;
             font-size: 1.2rem;
             display: flex;
@@ -205,13 +217,22 @@
             justify-content: center;
             cursor: pointer;
             z-index: 5;
-            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
             transition: background 0.2s, transform 0.2s;
         }
 
-        .slider-arrow:hover { background: #ffffff; transform: translateY(-50%) scale(1.06); }
-        .slider-arrow.prev { left: 12px; }
-        .slider-arrow.next { right: 12px; }
+        .slider-arrow:hover {
+            background: #ffffff;
+            transform: translateY(-50%) scale(1.06);
+        }
+
+        .slider-arrow.prev {
+            left: 12px;
+        }
+
+        .slider-arrow.next {
+            right: 12px;
+        }
 
         .slider-dots {
             position: absolute;
@@ -227,7 +248,7 @@
             width: 10px;
             height: 10px;
             border-radius: 50%;
-            background: rgba(255,255,255,0.6);
+            background: rgba(255, 255, 255, 0.6);
             border: none;
             cursor: pointer;
             padding: 0;
@@ -384,7 +405,7 @@
 
         .footer-qr img:hover {
             transform: scale(1.05);
-            box-shadow: 0 6px 18px rgba(0,0,0,0.3);
+            box-shadow: 0 6px 18px rgba(0, 0, 0, 0.3);
         }
 
         .footer-qr-label {
@@ -399,11 +420,16 @@
                 grid-template-columns: repeat(3, 1fr);
                 gap: 1.8rem;
             }
-            .section-title { font-size: 2rem; }
+
+            .section-title {
+                font-size: 2rem;
+            }
         }
 
         @media (max-width: 639px) {
-            .menu-toggle { display: block; }
+            .menu-toggle {
+                display: block;
+            }
 
             .nav-links {
                 display: none;
@@ -415,8 +441,13 @@
                 border-top: 1px solid #eaeef2;
             }
 
-            .nav-links.active { display: flex; }
-            .nav-links li { width: 100%; }
+            .nav-links.active {
+                display: flex;
+            }
+
+            .nav-links li {
+                width: 100%;
+            }
 
             .nav-links a {
                 display: block;
@@ -431,29 +462,75 @@
                 border-bottom-color: transparent;
             }
 
-            .nav-links a.active { background: #eef6f6; }
+            .nav-links a.active {
+                background: #eef6f6;
+            }
 
-            .container { margin: 1.5rem auto; }
-            .section-title { font-size: 1.7rem; margin-bottom: 1.5rem; }
-            .product-card { padding: 1.8rem 1rem; }
+            .container {
+                margin: 1.5rem auto;
+            }
 
-            .nav-right { margin-left: auto; gap: 0.5rem; }
-            .nav-qr img { width: 54px; height: 54px; }
-            .logo { font-size: 1.25rem; }
-            .logo img { width: 34px; height: 34px; }
+            .section-title {
+                font-size: 1.7rem;
+                margin-bottom: 1.5rem;
+            }
 
-            .slider { padding: 0 0.8rem; margin-top: 1rem; }
-            .slider-track { aspect-ratio: 16 / 10; border-radius: 14px; }
-            .slider-arrow { width: 36px; height: 36px; font-size: 1rem; }
-            .slider-arrow.prev { left: 8px; }
-            .slider-arrow.next { right: 8px; }
+            .product-card {
+                padding: 1.8rem 1rem;
+            }
+
+            .nav-right {
+                margin-left: auto;
+                gap: 0.5rem;
+            }
+
+            .nav-qr img {
+                width: 54px;
+                height: 54px;
+            }
+
+            .logo {
+                font-size: 1.25rem;
+            }
+
+            .logo img {
+                width: 34px;
+                height: 34px;
+            }
+
+            .slider {
+                padding: 0 0.8rem;
+                margin-top: 1rem;
+            }
+
+            .slider-track {
+                aspect-ratio: 16 / 10;
+                border-radius: 14px;
+            }
+
+            .slider-arrow {
+                width: 36px;
+                height: 36px;
+                font-size: 1rem;
+            }
+
+            .slider-arrow.prev {
+                left: 8px;
+            }
+
+            .slider-arrow.next {
+                right: 8px;
+            }
         }
 
         @media (min-width: 1024px) {
-            .products-grid { gap: 2rem; }
+            .products-grid {
+                gap: 2rem;
+            }
         }
     </style>
 </head>
+
 <body>
 
     <header class="header">
@@ -464,8 +541,9 @@
             </a>
 
             <div class="nav-right">
-                <a href="qr.jpg" download="qr.jpg" class="nav-qr" title="Download QR" aria-label="Download QR code">
-                    <img src="qr.jpg" alt="QR code">
+                <a href="https://t.me/dbcomputershopsupport?direct" target="_blank" rel="noopener noreferrer"
+                    class="nav-qr" title="Open Telegram link" aria-label="Open Telegram link">
+                    <img src="telegramqr.jpg" alt="QR code">
                 </a>
 
                 <button class="lang-toggle" id="langToggle" aria-label="Switch language">EN</button>
@@ -500,73 +578,85 @@
     <main class="container" id="productsPage">
         <h2 class="section-title" data-i18n="section_title">Our products (10) — click any to open Telegram</h2>
         <div class="products-grid" id="productGrid">
-            <a href="https://t.me/dbcomputershopsupport?direct" target="_blank" rel="noopener" class="product-card" data-khr="10000" data-usd="2.5">
+            <a href="https://t.me/dbcomputershopsupport?direct" target="_blank" rel="noopener" class="product-card"
+                data-khr="10000" data-usd="2.5">
                 <div class="product-img"><img src="1.jpg" alt="Wireless Headphones" loading="lazy"></div>
                 <div class="product-name" data-i18n="p1">Wireless Headphones</div>
                 <div class="product-price" data-price></div>
                 <button class="product-btn" data-i18n="buy_btn">Contact to Telegram to buy</button>
             </a>
-            <a href="https://t.me/dbcomputershopsupport?direct" target="_blank" rel="noopener" class="product-card" data-khr="10000" data-usd="2.5">
+            <a href="https://t.me/dbcomputershopsupport?direct" target="_blank" rel="noopener" class="product-card"
+                data-khr="10000" data-usd="2.5">
                 <div class="product-img"><img src="2.jpg" alt="Smartphone X" loading="lazy"></div>
                 <div class="product-name" data-i18n="p2">Smartphone X</div>
                 <div class="product-price" data-price></div>
                 <button class="product-btn" data-i18n="buy_btn">Contact to Telegram to buy</button>
             </a>
-            <a href="https://t.me/dbcomputershopsupport?direct" target="_blank" rel="noopener" class="product-card" data-khr="10000" data-usd="2.5">
+            <a href="https://t.me/dbcomputershopsupport?direct" target="_blank" rel="noopener" class="product-card"
+                data-khr="10000" data-usd="2.5">
                 <div class="product-img"><img src="3.jpg" alt="UltraBook Pro" loading="lazy"></div>
                 <div class="product-name" data-i18n="p3">UltraBook Pro</div>
                 <div class="product-price" data-price></div>
                 <button class="product-btn" data-i18n="buy_btn">Contact to Telegram to buy</button>
             </a>
-            <a href="https://t.me/dbcomputershopsupport?direct" target="_blank" rel="noopener" class="product-card" data-khr="10000" data-usd="2.5">
+            <a href="https://t.me/dbcomputershopsupport?direct" target="_blank" rel="noopener" class="product-card"
+                data-khr="10000" data-usd="2.5">
                 <div class="product-img"><img src="4.jpg" alt="Smart Watch" loading="lazy"></div>
                 <div class="product-name" data-i18n="p4">Smart Watch</div>
                 <div class="product-price" data-price></div>
                 <button class="product-btn" data-i18n="buy_btn">Contact to Telegram to buy</button>
             </a>
-            <a href="https://t.me/dbcomputershopsupport?direct" target="_blank" rel="noopener" class="product-card" data-khr="10000" data-usd="2.5">
+            <a href="https://t.me/dbcomputershopsupport?direct" target="_blank" rel="noopener" class="product-card"
+                data-khr="10000" data-usd="2.5">
                 <div class="product-img"><img src="5.jpg" alt="DSLR Camera" loading="lazy"></div>
                 <div class="product-name" data-i18n="p5">DSLR Camera</div>
                 <div class="product-price" data-price></div>
                 <button class="product-btn" data-i18n="buy_btn">Contact to Telegram to buy</button>
             </a>
-            <a href="https://t.me/dbcomputershopsupport?direct" target="_blank" rel="noopener" class="product-card" data-khr="20000" data-usd="5">
+            <a href="https://t.me/dbcomputershopsupport?direct" target="_blank" rel="noopener" class="product-card"
+                data-khr="20000" data-usd="5">
                 <div class="product-img"><img src="6.jpg" alt="Tablet Air" loading="lazy"></div>
                 <div class="product-name" data-i18n="p6">Tablet Air</div>
                 <div class="product-price" data-price></div>
                 <button class="product-btn" data-i18n="buy_btn">Contact to Telegram to buy</button>
             </a>
-            <a href="https://t.me/dbcomputershopsupport?direct" target="_blank" rel="noopener" class="product-card" data-khr="20000" data-usd="5">
+            <a href="https://t.me/dbcomputershopsupport?direct" target="_blank" rel="noopener" class="product-card"
+                data-khr="20000" data-usd="5">
                 <div class="product-img"><img src="7.jpg" alt="Game Controller" loading="lazy"></div>
                 <div class="product-name" data-i18n="p7">Game Controller</div>
                 <div class="product-price" data-price></div>
                 <button class="product-btn" data-i18n="buy_btn">Contact to Telegram to buy</button>
             </a>
-            <a href="https://t.me/dbcomputershopsupport?direct" target="_blank" rel="noopener" class="product-card" data-khr="20000" data-usd="5">
+            <a href="https://t.me/dbcomputershopsupport?direct" target="_blank" rel="noopener" class="product-card"
+                data-khr="20000" data-usd="5">
                 <div class="product-img"><img src="8.jpg" alt="Wireless Mouse" loading="lazy"></div>
                 <div class="product-name" data-i18n="p8">Wireless Mouse</div>
                 <div class="product-price" data-price></div>
                 <button class="product-btn" data-i18n="buy_btn">Contact to Telegram to buy</button>
             </a>
-            <a href="https://t.me/dbcomputershopsupport?direct" target="_blank" rel="noopener" class="product-card" data-khr="20000" data-usd="5">
+            <a href="https://t.me/dbcomputershopsupport?direct" target="_blank" rel="noopener" class="product-card"
+                data-khr="20000" data-usd="5">
                 <div class="product-img"><img src="9.jpg" alt="Mechanical Keyboard" loading="lazy"></div>
                 <div class="product-name" data-i18n="p9">Mechanical Keyboard</div>
                 <div class="product-price" data-price></div>
                 <button class="product-btn" data-i18n="buy_btn">Contact to Telegram to buy</button>
             </a>
-            <a href="https://t.me/dbcomputershopsupport?direct" target="_blank" rel="noopener" class="product-card" data-khr="20000" data-usd="5">
+            <a href="https://t.me/dbcomputershopsupport?direct" target="_blank" rel="noopener" class="product-card"
+                data-khr="20000" data-usd="5">
                 <div class="product-img"><img src="10.jpg" alt="4K Monitor" loading="lazy"></div>
                 <div class="product-name" data-i18n="p10">4K Monitor</div>
                 <div class="product-price" data-price></div>
                 <button class="product-btn" data-i18n="buy_btn">Contact to Telegram to buy</button>
             </a>
-            <a href="https://t.me/dbcomputershopsupport?direct" target="_blank" rel="noopener" class="product-card" data-khr="20000" data-usd="5">
+            <a href="https://t.me/dbcomputershopsupport?direct" target="_blank" rel="noopener" class="product-card"
+                data-khr="20000" data-usd="5">
                 <div class="product-img"><img src="11.jpg" alt="4K Monitor" loading="lazy"></div>
                 <div class="product-name" data-i18n="p11">4K Monitor</div>
                 <div class="product-price" data-price></div>
                 <button class="product-btn" data-i18n="buy_btn">Contact to Telegram to buy</button>
             </a>
-            <a href="https://t.me/dbcomputershopsupport?direct" target="_blank" rel="noopener" class="product-card" data-khr="44000" data-usd="11">
+            <a href="https://t.me/dbcomputershopsupport?direct" target="_blank" rel="noopener" class="product-card"
+                data-khr="44000" data-usd="11">
                 <div class="product-img"><img src="12.jpg" alt="4K Monitor" loading="lazy"></div>
                 <div class="product-name" data-i18n="p12">4K Monitor</div>
                 <div class="product-price" data-price></div>
@@ -577,8 +667,9 @@
 
     <footer class="footer">
         <div class="footer-qr">
-            <a href="qr.jpg" download="qr.jpg" title="Download QR">
-                <img src="qr.jpg" alt="QR code to website">
+            <a href="https://t.me/dbcomputershopsupport?direct" target="_blank" rel="noopener noreferrer"
+                title="Open Telegram link">
+                <img src="telegramqr.jpg" alt="QR code to Telegram support">
             </a>
             <div class="footer-qr-label" data-i18n="qr_label">Scan to visit our website</div>
         </div>
@@ -592,12 +683,12 @@
     </footer>
 
     <script>
-        (function() {
+        (function () {
             // ===== HAMBURGER =====
             const toggleBtn = document.getElementById('menuToggle');
             const navLinks = document.getElementById('navLinks');
             if (toggleBtn && navLinks) {
-                toggleBtn.addEventListener('click', function(e) {
+                toggleBtn.addEventListener('click', function (e) {
                     e.preventDefault();
                     const isActive = navLinks.classList.toggle('active');
                     toggleBtn.setAttribute('aria-expanded', isActive);
@@ -621,7 +712,7 @@
 
             // ===== LANGUAGE SWITCH =====
             const translations = {
-                en: { nav_home: "Home", nav_about: "About", nav_contacts: "Contacts", section_title: "Our products (10) — click any to open Telegram", buy_btn: "Contact to Telegram to buy", p1: "1 USB Type-C", p2: "2 USB Micro", p3: "3 USB Lighning Iphone", p4: "4 12W Adapter", p5: "5 3.5mm jack earphones", p6: "6 Car Adaptor 20W", p7: "7 Type-C Lightning Iphone", p8: "8 20W Type-C Adapter", p9: "9 3-USB Type-C Lightning Micro", p10: "10 Type-C Type-C", p11: "11 Type-C Earphones", p12: "12 Bluetooth Earbuds" ,  footer_copy: "© 2025 DB Computer. All rights reserved.", currency_khr: "KHR", currency_usd: "USD", qr_label: "Scan to visit our website" },
+                en: { nav_home: "Home", nav_about: "About", nav_contacts: "Contacts", section_title: "Our products (10) — click any to open Telegram", buy_btn: "Contact to Telegram to buy", p1: "1 USB Type-C", p2: "2 USB Micro", p3: "3 USB Lighning Iphone", p4: "4 12W Adapter", p5: "5 3.5mm jack earphones", p6: "6 Car Adaptor 20W", p7: "7 Type-C Lightning Iphone", p8: "8 20W Type-C Adapter", p9: "9 3-USB Type-C Lightning Micro", p10: "10 Type-C Type-C", p11: "11 Type-C Earphones", p12: "12 Bluetooth Earbuds", footer_copy: "© 2025 DB Computer. All rights reserved.", currency_khr: "KHR", currency_usd: "USD", qr_label: "Scan to visit our website" },
                 km: { nav_home: "ទំព័រដើម", nav_about: "អំពីយើង", nav_contacts: "ទំនាក់ទំនង", section_title: "ផលិតផលរបស់យើង (10) — ចុចលើផលិតផលណាមួយដើម្បីបើក តេលេក្រាម", buy_btn: "ទំនាក់ទំនងតាម តេលេក្រាម ដើម្បីទិញ", p1: "1 ដុយយូអេសប៊ីថែបស៊ី", p2: "2 ដុយមៃក្រូ", p3: "3 ដុយយូអេសប៊ីអាយហ្វូន", p4: "4 ដុំសាក១២វ៉ាត់", p5: "5 កាសឌុយមូល", p6: "6 ដុយកន្ទុយបារី", p7: "7 ដុយថែបស៊ីអាយហ្វូន", p8: "8 ដុំសាក២០វ៉ាត់", p9: "9 ដុយខ្សែ៣", p10: "10 ដុយថែបស៊ីថែបស៊ី", p11: "11 កាសថែបសុី", p12: "12 កាសប៊្លូធូរ", footer_copy: "© 2025 DB Computer ។ រក្សាសិទ្ធិគ្រប់យ៉ាង។", currency_khr: "រៀល", currency_usd: "ដុល្លារ", qr_label: "ស្កេនដើម្បីចូលមើលគេហទំព័ររបស់យើង" }
             };
             let currentLang = 'km';
@@ -654,7 +745,7 @@
                 currentLang = lang;
             }
 
-            langToggle.addEventListener('click', function() {
+            langToggle.addEventListener('click', function () {
                 applyLanguage(currentLang === 'km' ? 'en' : 'km');
             });
 
@@ -664,10 +755,10 @@
             const slides = ["cover1.jpg", "cover2.jpg"]; // ← ADD NEW SLIDES HERE
 
             const sliderSlides = document.getElementById('sliderSlides');
-            const sliderDots   = document.getElementById('sliderDots');
-            const sliderPrev   = document.getElementById('sliderPrev');
-            const sliderNext   = document.getElementById('sliderNext');
-            const sliderTrack  = document.getElementById('sliderTrack');
+            const sliderDots = document.getElementById('sliderDots');
+            const sliderPrev = document.getElementById('sliderPrev');
+            const sliderNext = document.getElementById('sliderNext');
+            const sliderTrack = document.getElementById('sliderTrack');
 
             let currentSlide = 0;
             let autoTimer = null;
@@ -736,4 +827,5 @@
         })();
     </script>
 </body>
+
 </html>

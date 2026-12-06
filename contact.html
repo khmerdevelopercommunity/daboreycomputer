@@ -1,12 +1,17 @@
 <!DOCTYPE html>
 <html lang="km">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes">
     <title>Contacts · DB Computer</title>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
     <style>
-        * { margin: 0; padding: 0; box-sizing: border-box; }
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
 
         body {
             font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
@@ -49,7 +54,9 @@
             text-decoration: none;
         }
 
-        .logo span { color: #2b7a78; }
+        .logo span {
+            color: #2b7a78;
+        }
 
         .logo img {
             width: 40px;
@@ -69,7 +76,10 @@
             margin-left: auto;
         }
 
-        .nav-qr { display: flex; align-items: center; }
+        .nav-qr {
+            display: flex;
+            align-items: center;
+        }
 
         .nav-qr img {
             width: 64px;
@@ -86,7 +96,7 @@
 
         .nav-qr img:hover {
             transform: scale(1.06);
-            box-shadow: 0 6px 16px rgba(0,0,0,0.15);
+            box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
         }
 
         .lang-toggle {
@@ -120,7 +130,9 @@
             transition: color 0.2s;
         }
 
-        .menu-toggle:hover { color: #2b7a78; }
+        .menu-toggle:hover {
+            color: #2b7a78;
+        }
 
         .nav-links {
             display: flex;
@@ -184,7 +196,9 @@
             border-bottom: 1px solid #f0f4f8;
         }
 
-        .contact-row:last-child { border-bottom: none; }
+        .contact-row:last-child {
+            border-bottom: none;
+        }
 
         .contact-row i {
             font-size: 1.4rem;
@@ -214,7 +228,9 @@
             font-weight: 600;
         }
 
-        .contact-row .value a:hover { text-decoration: underline; }
+        .contact-row .value a:hover {
+            text-decoration: underline;
+        }
 
         /* ===== Telegram QR block (new) ===== */
         .telegram-qr {
@@ -238,7 +254,7 @@
 
         .telegram-qr img:hover {
             transform: scale(1.04);
-            box-shadow: 0 6px 18px rgba(0,0,0,0.2);
+            box-shadow: 0 6px 18px rgba(0, 0, 0, 0.2);
         }
 
         .telegram-qr-label {
@@ -316,7 +332,10 @@
             text-decoration: underline;
         }
 
-        .footer p { margin: 0.5rem 0; opacity: 0.9; }
+        .footer p {
+            margin: 0.5rem 0;
+            opacity: 0.9;
+        }
 
         .footer-qr {
             display: inline-flex;
@@ -339,7 +358,7 @@
 
         .footer-qr img:hover {
             transform: scale(1.05);
-            box-shadow: 0 6px 18px rgba(0,0,0,0.3);
+            box-shadow: 0 6px 18px rgba(0, 0, 0, 0.3);
         }
 
         .footer-qr-label {
@@ -350,7 +369,9 @@
         }
 
         @media (max-width: 639px) {
-            .menu-toggle { display: block; }
+            .menu-toggle {
+                display: block;
+            }
 
             .nav-links {
                 display: none;
@@ -362,8 +383,13 @@
                 border-top: 1px solid #eaeef2;
             }
 
-            .nav-links.active { display: flex; }
-            .nav-links li { width: 100%; }
+            .nav-links.active {
+                display: flex;
+            }
+
+            .nav-links li {
+                width: 100%;
+            }
 
             .nav-links a {
                 display: block;
@@ -378,19 +404,50 @@
                 border-bottom-color: transparent;
             }
 
-            .nav-links a.active { background: #eef6f6; }
+            .nav-links a.active {
+                background: #eef6f6;
+            }
 
-            .container { margin: 1.5rem auto; }
-            .section-title { font-size: 1.7rem; margin-bottom: 1.5rem; }
-            .nav-right { margin-left: auto; gap: 0.5rem; }
-            .nav-qr img { width: 54px; height: 54px; }
-            .map-wrap iframe { height: 300px; }
-            .logo { font-size: 1.25rem; }
-            .logo img { width: 34px; height: 34px; }
-            .telegram-qr img { width: 130px; height: 130px; }
+            .container {
+                margin: 1.5rem auto;
+            }
+
+            .section-title {
+                font-size: 1.7rem;
+                margin-bottom: 1.5rem;
+            }
+
+            .nav-right {
+                margin-left: auto;
+                gap: 0.5rem;
+            }
+
+            .nav-qr img {
+                width: 54px;
+                height: 54px;
+            }
+
+            .map-wrap iframe {
+                height: 300px;
+            }
+
+            .logo {
+                font-size: 1.25rem;
+            }
+
+            .logo img {
+                width: 34px;
+                height: 34px;
+            }
+
+            .telegram-qr img {
+                width: 130px;
+                height: 130px;
+            }
         }
     </style>
 </head>
+
 <body>
 
     <header class="header">
@@ -401,8 +458,9 @@
             </a>
 
             <div class="nav-right">
-                <a href="qr.jpg" download="qr.jpg" class="nav-qr" title="Download QR" aria-label="Download QR code">
-                    <img src="qr.jpg" alt="QR code">
+                <a href="https://t.me/dbcomputershopsupport?direct" target="_blank" rel="noopener noreferrer"
+                    class="nav-qr" title="Open Telegram link" aria-label="Open Telegram link">
+                    <img src="telegramqr.jpg" alt="QR code">
                 </a>
 
                 <button class="lang-toggle" id="langToggle" aria-label="Switch language">EN</button>
@@ -428,7 +486,8 @@
                 <i class="fas fa-map-marker-alt"></i>
                 <div>
                     <div class="label" data-i18n="label_address">Address</div>
-                    <div class="value" data-i18n="address_value">#123, Street 456, Sangkat Boeung Keng Kang I, Khan Boeung Keng Kang, Phnom Penh, Cambodia</div>
+                    <div class="value" data-i18n="address_value">#123, Street 456, Sangkat Boeung Keng Kang I, Khan
+                        Boeung Keng Kang, Phnom Penh, Cambodia</div>
                 </div>
             </div>
 
@@ -436,7 +495,8 @@
                 <i class="fab fa-telegram"></i>
                 <div>
                     <div class="label" data-i18n="label_telegram">Telegram</div>
-                    <div class="value"><a href="https://t.me/dbcomputershopsupport?direct" target="_blank" rel="noopener">@dbcomputershop</a></div>
+                    <div class="value"><a href="https://t.me/dbcomputershop" target="_blank"
+                            rel="noopener">@dbcomputershop</a></div>
                 </div>
             </div>
 
@@ -450,14 +510,15 @@
 
             <!-- ===== Telegram QR (new) ===== -->
             <div class="telegram-qr">
-                <a href="telegramqr.jpg" download="telegramqr.jpg" title="Download Telegram QR">
+                <a href="https://t.me/dbcomputershopsupport?direct" target="_blank" rel="noopener noreferrer"
+                    title="Open Telegram link">
                     <img src="telegramqr.jpg" alt="Telegram QR code">
                 </a>
                 <div class="telegram-qr-label" data-i18n="telegram_qr_label">Scan to chat with us on Telegram</div>
             </div>
 
             <div style="text-align:center; margin-top:1.2rem;">
-                <a href="https://t.me/dbcomputershopsupport?direct" target="_blank" rel="noopener" class="btn-telegram">
+                <a href="https://t.me/dbcomputershop" target="_blank" rel="noopener" class="btn-telegram">
                     <i class="fab fa-telegram"></i>
                     <span data-i18n="btn_telegram">Message us on Telegram</span>
                 </a>
@@ -467,10 +528,8 @@
         <div class="map-wrap">
             <iframe
                 src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d7816.887900779192!2d104.8906613014642!3d11.591664515549754!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x310951c101f3be41%3A0xbff5dd43e38e162e!2sDB%20Computer!5e0!3m2!1sen!2skh!4v1794745141533!5m2!1sen!2skh"
-                loading="lazy"
-                referrerpolicy="strict-origin-when-cross-origin"
-                title="DB Computer location on Google Maps"
-                allowfullscreen>
+                loading="lazy" referrerpolicy="strict-origin-when-cross-origin"
+                title="DB Computer location on Google Maps" allowfullscreen>
             </iframe>
         </div>
         <p class="map-note" data-i18n="map_note">Location shown is approximate — exact coordinates will be updated.</p>
@@ -478,8 +537,9 @@
 
     <footer class="footer">
         <div class="footer-qr">
-            <a href="qr.jpg" download="qr.jpg" title="Download QR">
-                <img src="qr.jpg" alt="QR code to website">
+            <a href="https://t.me/dbcomputershopsupport?direct" target="_blank" rel="noopener noreferrer"
+                title="Open Telegram link">
+                <img src="telegramqr.jpg" alt="QR code to Telegram support">
             </a>
             <div class="footer-qr-label" data-i18n="qr_label">Scan to visit our website</div>
         </div>
@@ -493,13 +553,13 @@
     </footer>
 
     <script>
-        (function() {
+        (function () {
             // ----- HAMBURGER -----
             const toggleBtn = document.getElementById('menuToggle');
             const navLinks = document.getElementById('navLinks');
 
             if (toggleBtn && navLinks) {
-                toggleBtn.addEventListener('click', function(e) {
+                toggleBtn.addEventListener('click', function (e) {
                     e.preventDefault();
                     const isActive = navLinks.classList.toggle('active');
                     toggleBtn.setAttribute('aria-expanded', isActive);
@@ -575,7 +635,7 @@
                 currentLang = lang;
             }
 
-            langToggle.addEventListener('click', function() {
+            langToggle.addEventListener('click', function () {
                 applyLanguage(currentLang === 'km' ? 'en' : 'km');
             });
 
@@ -583,4 +643,5 @@
         })();
     </script>
 </body>
+
 </html>
